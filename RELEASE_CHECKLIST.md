@@ -19,6 +19,12 @@
 - [ ] Run `tools/package_release.ps1`
 - [ ] Confirm `dist/SoraSleepMaster-1.0.0-win64.zip` exists
 - [ ] Confirm package includes the standalone EXE, VST3 bundle, README, CHANGELOG, LICENSE, and Brand assets
+- [ ] Run `tools/build_installer.ps1`
+- [ ] Confirm `dist/installer/SoraSleepMaster-Setup-1.0.0-win64.exe` exists
+- [ ] Install on a clean Windows profile or test machine when possible
+- [ ] Confirm standalone shortcut launches
+- [ ] Confirm VST3 is installed under `C:\Program Files\Common Files\VST3\SoraSleep`
+- [ ] Confirm uninstall removes installed app and VST3 bundle
 
 ## Notes
 - Keep `dist/` out of source commits.

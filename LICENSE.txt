@@ -1,0 +1,5 @@
+SoraSleep Master
+Copyright (c) 2026 SoraSleep.
+
+This build is provided for private testing and release preparation.
+Do not redistribute commercially without a separate license agreement from SoraSleep.

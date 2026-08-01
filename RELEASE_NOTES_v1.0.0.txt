@@ -1,0 +1,23 @@
+SoraSleep Master 1.0.0 Release Notes
+====================================
+
+Highlights:
+- Minimal neon-blue mastering interface.
+- Source / Reference / Master comparison cards.
+- Wave grid visualization with problem markers.
+- QA Dashboard with OK/WARN/FIX states.
+- 71 factory presets plus user preset management.
+- Auto Master, Auto Song, Auto Batch, and Batch Review workflows.
+- Hi-res native export targets with export reports.
+- MIDI map support for Suno/Basic Pitch workflows.
+- Standalone Windows app and VST3 plugin build.
+
+Validation checklist for this release:
+- Standalone build: Release x64.
+- VST3 build: Release x64.
+- Unit test suite: required before packaging.
+- pluginval strictness 5: required before packaging.
+
+Known notes:
+- 32-bit Archive WAV is intended for DAW/archive handoff, not normal streaming release.
+- If Windows SmartScreen warns on first launch, code signing is the next commercial-release step.
