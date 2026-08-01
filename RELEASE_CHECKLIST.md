@@ -21,6 +21,8 @@
 - [ ] Confirm package includes the standalone EXE, VST3 bundle, README, CHANGELOG, LICENSE, and Brand assets
 - [ ] Run `tools/build_installer.ps1`
 - [ ] Confirm `dist/installer/SoraSleepMaster-Setup-1.0.0-win64.exe` exists
+- [ ] Run `tools/verify_release.ps1`
+- [ ] If a code-signing certificate is available, run `tools/sign_release.ps1`
 - [ ] Install on a clean Windows profile or test machine when possible
 - [ ] Confirm standalone shortcut launches
 - [ ] Confirm VST3 is installed under `C:\Program Files\Common Files\VST3\SoraSleep`

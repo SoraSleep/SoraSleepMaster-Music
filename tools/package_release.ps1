@@ -27,6 +27,8 @@ if (Test-Path $packageDir) {
 New-Item -ItemType Directory -Force -Path $packageDir | Out-Null
 New-Item -ItemType Directory -Force -Path (Join-Path $packageDir 'VST3') | Out-Null
 New-Item -ItemType Directory -Force -Path (Join-Path $packageDir 'Brand') | Out-Null
+New-Item -ItemType Directory -Force -Path (Join-Path $packageDir 'Docs') | Out-Null
+New-Item -ItemType Directory -Force -Path (Join-Path $packageDir 'Landing') | Out-Null
 
 Copy-Item -LiteralPath $standaloneExe -Destination $packageDir -Force
 Copy-Item -LiteralPath $vst3Dir -Destination (Join-Path $packageDir 'VST3') -Recurse -Force
@@ -46,6 +48,10 @@ foreach ($file in $brandFiles) {
         Copy-Item -LiteralPath $source -Destination (Join-Path $packageDir 'Brand') -Force
     }
 }
+
+Copy-Item -LiteralPath (Join-Path $Root 'Docs\UserManual.md') -Destination (Join-Path $packageDir 'Docs') -Force
+Copy-Item -LiteralPath (Join-Path $Root 'Docs\help.html') -Destination (Join-Path $packageDir 'Docs') -Force
+Copy-Item -LiteralPath (Join-Path $Root 'Landing\index.html') -Destination (Join-Path $packageDir 'Landing') -Force
 
 @"
 SoraSleep Master $version

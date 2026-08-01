@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SoraSleep Master</title>
+  <meta name="description" content="Hi-res mastering, reference QA, presets, and batch delivery for Windows.">
+  <link rel="icon" href="../Assets/Brand/favicon.ico">
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #050811;
+      --panel: #081321;
+      --line: #16406b;
+      --cyan: #3ff4ff;
+      --blue: #2f8cff;
+      --green: #73ffd4;
+      --text: #f5f8ff;
+      --muted: #b7d7ff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: linear-gradient(135deg, #071425, #050811 54%, #071b31);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    main {
+      width: min(1140px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 30px 0 52px;
+    }
+    .hero {
+      min-height: 74vh;
+      display: grid;
+      align-content: center;
+      gap: 22px;
+      border-bottom: 1px solid rgba(63, 244, 255, .18);
+    }
+    .brand {
+      width: min(760px, 100%);
+      height: auto;
+    }
+    h1 {
+      margin: 0;
+      max-width: 780px;
+      font-size: clamp(36px, 7vw, 86px);
+      line-height: 1.02;
+      letter-spacing: 0;
+    }
+    .sub {
+      max-width: 760px;
+      color: var(--muted);
+      font-size: 20px;
+      font-weight: 600;
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .button {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding: 0 18px;
+      border-radius: 6px;
+      border: 1px solid rgba(63, 244, 255, .46);
+      background: rgba(63, 244, 255, .14);
+      color: var(--text);
+      text-decoration: none;
+      font-weight: 800;
+    }
+    .button.secondary {
+      background: rgba(8, 19, 33, .72);
+      color: var(--muted);
+    }
+    section {
+      padding: 32px 0 0;
+    }
+    h2 {
+      margin: 0 0 16px;
+      color: var(--cyan);
+      letter-spacing: 0;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 12px;
+    }
+    .card {
+      min-height: 122px;
+      padding: 16px;
+      border-radius: 8px;
+      border: 1px solid rgba(47, 140, 255, .36);
+      background: rgba(8, 19, 33, .78);
+    }
+    .card strong {
+      color: var(--green);
+      display: block;
+      margin-bottom: 8px;
+    }
+    code {
+      color: var(--muted);
+      background: #06101b;
+      border: 1px solid rgba(63, 244, 255, .22);
+      border-radius: 5px;
+      padding: 2px 5px;
+    }
+    footer {
+      color: #8aa5c8;
+      padding-top: 34px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="hero">
+      <img class="brand" src="../Assets/Brand/sorasleep-master-logo-1400x420.png" alt="SoraSleep Master">
+      <h1>Hi-res mastering with reference QA and batch delivery.</h1>
+      <p class="sub">Standalone Windows app and VST3 plugin for WAV/AIFF post-production, presets, Auto Master, release checks, and export reports.</p>
+      <div class="actions">
+        <a class="button" href="../dist/installer/SoraSleepMaster-Setup-1.0.0-win64.exe">Download Installer</a>
+        <a class="button secondary" href="../dist/SoraSleepMaster-1.0.0-win64.zip">Portable ZIP</a>
+        <a class="button secondary" href="../Docs/help.html">Open Help</a>
+      </div>
+    </section>
+
+    <section>
+      <h2>Core Workflow</h2>
+      <div class="grid">
+        <div class="card"><strong>Reference A/B</strong>Compare Source, Master, and REF with loudness, true peak, and width deltas.</div>
+        <div class="card"><strong>QA Dashboard</strong>OK/WARN/FIX checks for loudness, true peak, dynamics, and phase.</div>
+        <div class="card"><strong>Hi-Res Export</strong>24-bit native, strict streaming, CD dither, and archive targets.</div>
+        <div class="card"><strong>Batch Ready</strong>Process up to 20 files with CSV/report review.</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Release Targets</h2>
+      <div class="grid">
+        <div class="card"><strong>Hi-Res 24 Native / -1 TP</strong>Best default for hi-res source material.</div>
+        <div class="card"><strong>Strict 24 Streaming / -2 TP</strong>Safer for loud masters and streaming normalization.</div>
+        <div class="card"><strong>CD 16 Dither / -2 TP</strong>Compatibility export with TPDF dither.</div>
+        <div class="card"><strong>Archive 32 Float</strong>DAW/archive handoff target.</div>
+      </div>
+    </section>
+
+    <footer>
+      SoraSleep Master 1.0.0 • Windows x64 • Installer path: <code>dist/installer/SoraSleepMaster-Setup-1.0.0-win64.exe</code>
+    </footer>
+  </main>
+</body>
+</html>

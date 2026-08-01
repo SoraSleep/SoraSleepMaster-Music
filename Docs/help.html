@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SoraSleep Master Help</title>
+  <link rel="icon" href="../Assets/Brand/favicon.ico">
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #050811;
+      --panel: #081321;
+      --line: #16406b;
+      --cyan: #3ff4ff;
+      --blue: #2f8cff;
+      --green: #73ffd4;
+      --text: #f5f8ff;
+      --muted: #b7d7ff;
+      --warn: #79b7ff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: radial-gradient(circle at top left, #0d3155 0, var(--bg) 42%);
+      color: var(--text);
+      line-height: 1.55;
+    }
+    main {
+      width: min(1080px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 34px 0 56px;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      padding: 22px;
+      border: 1px solid rgba(63, 244, 255, .34);
+      background: rgba(8, 19, 33, .82);
+      border-radius: 8px;
+    }
+    header img { width: 92px; height: 92px; }
+    h1, h2 { margin: 0; letter-spacing: 0; }
+    h1 { font-size: 42px; }
+    h2 { margin-top: 34px; color: var(--cyan); }
+    .tagline { color: var(--muted); font-weight: 650; margin-top: 4px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 12px;
+      margin-top: 18px;
+    }
+    .card {
+      border: 1px solid rgba(47, 140, 255, .38);
+      background: rgba(8, 19, 33, .76);
+      border-radius: 8px;
+      padding: 16px;
+    }
+    .card strong { color: var(--green); }
+    code, pre {
+      background: #06101b;
+      color: var(--muted);
+      border: 1px solid rgba(63, 244, 255, .25);
+      border-radius: 6px;
+    }
+    code { padding: 2px 5px; }
+    pre { padding: 12px; overflow: auto; }
+    li { margin: 6px 0; }
+    a { color: var(--cyan); }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <img src="../Assets/Brand/sorasleep-master-icon-256.png" alt="SoraSleep Master icon">
+      <div>
+        <h1>SoraSleep Master</h1>
+        <div class="tagline">Hi-res mastering, reference QA, presets, and batch delivery.</div>
+      </div>
+    </header>
+
+    <h2>Quick Workflow</h2>
+    <div class="grid">
+      <div class="card"><strong>1. Load</strong><br>Drop a WAV/AIFF or press <code>LOAD</code>.</div>
+      <div class="card"><strong>2. Master</strong><br>Choose a preset or press <code>AUTO MASTER</code>.</div>
+      <div class="card"><strong>3. Compare</strong><br>Use Source / Reference / Master cards.</div>
+      <div class="card"><strong>4. Export</strong><br>Choose a target and press <code>EXPORT</code>.</div>
+    </div>
+
+    <h2>Export Targets</h2>
+    <ul>
+      <li><code>Hi-Res 24 Native / -1 TP</code>: default for hi-res source material.</li>
+      <li><code>Strict 24 Streaming / -2 TP</code>: safest target for loud streaming masters.</li>
+      <li><code>Apple TIDAL Qobuz 24</code>: hi-res delivery workflow.</li>
+      <li><code>CD 16 Dither / -2 TP</code>: compatibility export with TPDF dither.</li>
+      <li><code>Archive 32 Float</code>: DAW/archive handoff.</li>
+    </ul>
+
+    <h2>QA Dashboard</h2>
+    <p>The QA panel shows <code>LOUDNESS</code>, <code>TRUE PEAK</code>, <code>DYNAMICS</code>, and <code>PHASE</code> as OK/WARN/FIX chips.</p>
+
+    <h2>Batch</h2>
+    <p>Use <code>AUTO BATCH</code> for up to 20 files, then use <code>BATCH REVIEW</code> to inspect OK/WARN/FIX results and reports.</p>
+
+    <h2>VST3 Path</h2>
+    <pre>C:\Program Files\Common Files\VST3\SoraSleep\SoraSleep Master.vst3</pre>
+  </main>
+</body>
+</html>

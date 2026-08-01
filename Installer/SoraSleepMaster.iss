@@ -35,6 +35,8 @@ Name: "desktopicon"; Description: "Create a desktop shortcut"; GroupDescription:
 [Files]
 Source: "{#MyRoot}\build-vs-msbuild\SoraSleepMasterStandalone_artefacts\Release\{#MyAppExeName}"; DestDir: "{app}"; Flags: ignoreversion
 Source: "{#MyRoot}\Assets\Brand\*"; DestDir: "{app}\Brand"; Flags: ignoreversion recursesubdirs createallsubdirs
+Source: "{#MyRoot}\Docs\*"; DestDir: "{app}\Docs"; Flags: ignoreversion recursesubdirs createallsubdirs
+Source: "{#MyRoot}\Landing\*"; DestDir: "{app}\Landing"; Flags: ignoreversion recursesubdirs createallsubdirs
 Source: "{#MyRoot}\README_RELEASE.txt"; DestDir: "{app}"; DestName: "README.txt"; Flags: ignoreversion
 Source: "{#MyRoot}\RELEASE_NOTES_v1.0.0.txt"; DestDir: "{app}"; DestName: "RELEASE_NOTES.txt"; Flags: ignoreversion
 Source: "{#MyRoot}\LICENSE.txt"; DestDir: "{app}"; Flags: ignoreversion
@@ -42,6 +44,8 @@ Source: "{#MyRoot}\build-vs-msbuild\SoraSleepMaster_artefacts\Release\VST3\SoraS
 
 [Icons]
 Name: "{group}\SoraSleep Master"; Filename: "{app}\{#MyAppExeName}"
+Name: "{group}\SoraSleep Master Help"; Filename: "{app}\Docs\help.html"
+Name: "{group}\SoraSleep Master Download Page"; Filename: "{app}\Landing\index.html"
 Name: "{group}\Uninstall SoraSleep Master"; Filename: "{uninstallexe}"
 Name: "{autodesktop}\SoraSleep Master"; Filename: "{app}\{#MyAppExeName}"; Tasks: desktopicon
 
