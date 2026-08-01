@@ -1,0 +1,23 @@
+# Build artifacts
+build/
+build*/
+dist/
+tools/pluginval/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.vcxproj*
+*.sln
+*.user
+*.sdf
+*.opensdf
+*.log
+*.vst3
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# JetBrains
+.idea/

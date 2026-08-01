@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 420" role="img" aria-label="SoraSleep Master logo">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050811"/>
+      <stop offset="0.55" stop-color="#071b31"/>
+      <stop offset="1" stop-color="#050811"/>
+    </linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2f8cff"/>
+      <stop offset="0.45" stop-color="#3ff4ff"/>
+      <stop offset="1" stop-color="#73ffd4"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect width="1400" height="420" rx="54" fill="url(#bg)"/>
+  <g transform="translate(74 50)">
+    <rect x="0" y="0" width="320" height="320" rx="76" fill="#081321" stroke="url(#cyan)" stroke-width="8"/>
+    <circle cx="160" cy="160" r="108" fill="none" stroke="#3ff4ff" stroke-width="8" opacity="0.9" filter="url(#glow)"/>
+    <path d="M68 190 C88 150 104 150 124 190 S164 230 184 190 S224 150 252 190"
+          fill="none" stroke="#73ffd4" stroke-width="12" stroke-linecap="round" opacity="0.9"/>
+    <text x="160" y="148" text-anchor="middle"
+          font-family="Inter, Segoe UI, Arial, sans-serif" font-size="78" font-weight="800"
+          fill="#ffffff" letter-spacing="0">SS</text>
+    <text x="160" y="224" text-anchor="middle"
+          font-family="Inter, Segoe UI, Arial, sans-serif" font-size="26" font-weight="700"
+          fill="#79b7ff" letter-spacing="3">MASTER</text>
+  </g>
+  <g transform="translate(452 105)">
+    <text x="0" y="80" font-family="Inter, Segoe UI, Arial, sans-serif"
+          font-size="78" font-weight="800" fill="#ffffff">SoraSleep</text>
+    <text x="0" y="160" font-family="Inter, Segoe UI, Arial, sans-serif"
+          font-size="72" font-weight="700" fill="url(#cyan)">Master</text>
+    <path d="M4 208 H132 C154 208 158 178 178 178 C202 178 202 248 226 248 C250 248 252 208 274 208 H720"
+          fill="none" stroke="#3ff4ff" stroke-width="8" stroke-linecap="round" opacity="0.74"/>
+    <text x="0" y="270" font-family="Inter, Segoe UI, Arial, sans-serif"
+          font-size="30" font-weight="600" fill="#b7d7ff">Hi-Res Mastering • Reference QA • Batch Ready</text>
+  </g>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-label="SoraSleep Master icon">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="42%" r="70%">
+      <stop offset="0" stop-color="#0d3155"/>
+      <stop offset="0.58" stop-color="#071425"/>
+      <stop offset="1" stop-color="#050811"/>
+    </radialGradient>
+    <linearGradient id="stroke" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2f8cff"/>
+      <stop offset="0.42" stop-color="#3ff4ff"/>
+      <stop offset="1" stop-color="#73ffd4"/>
+    </linearGradient>
+    <filter id="glow" x="-35%" y="-35%" width="170%" height="170%">
+      <feGaussianBlur stdDeviation="18" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <rect x="64" y="64" width="896" height="896" rx="220" fill="url(#bg)"/>
+  <rect x="64" y="64" width="896" height="896" rx="220" fill="none" stroke="url(#stroke)" stroke-width="34"/>
+  <circle cx="512" cy="506" r="282" fill="none" stroke="#3ff4ff" stroke-width="30" opacity="0.95" filter="url(#glow)"/>
+  <path d="M226 594 C286 470 334 470 394 594 S514 718 574 594 S692 470 798 594"
+        fill="none" stroke="#73ffd4" stroke-width="44" stroke-linecap="round" opacity="0.9"/>
+  <text x="512" y="481" text-anchor="middle"
+        font-family="Inter, Segoe UI, Arial, sans-serif" font-size="260" font-weight="900"
+        fill="#ffffff" letter-spacing="-10">SS</text>
+</svg>
